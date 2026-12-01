@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<launchConfiguration type="abl.launchType">
+    <booleanAttribute key="abl.abl.REREAD_NO_LOCK" value="true"/>
+    <intAttribute key="abl.abl.STATEMENT_INPUT_CHARS" value="16000"/>
+    <intAttribute key="abl.abl.STATEMENT_TOKENS" value="4000"/>
+    <booleanAttribute key="abl.abl.USE_APPLICATION_ALERT" value="true"/>
+    <booleanAttribute key="abl.abl.USE_DEBUG_ALERT" value="true"/>
+    <booleanAttribute key="abl.abl.USE_SYSTEM_ALERT" value="true"/>
+    <booleanAttribute key="abl.client.HIDE_TTY" value="true"/>
+    <stringAttribute key="abl.client.PROVERSION" value="13.1 (64-bit)"/>
+    <booleanAttribute key="abl.client.USE_TTY" value="true"/>
+    <booleanAttribute key="abl.databases.USE_PROJECT" value="true"/>
+    <stringAttribute key="abl.debug.ABL_PROGRAM" value="01\part2.cls"/>
+    <stringAttribute key="abl.debug.ATTR_ABL_PROJECT_NAME" value="AdventOfCode"/>
+    <booleanAttribute key="abl.debug.GENERATE_LAUNCHER_PROGRAM" value="true"/>
+    <booleanAttribute key="abl.debug.PROPATH_USE_DEFAULT" value="true"/>
+    <stringAttribute key="abl.i18n.CASE_TABLE" value="BASIC"/>
+    <intAttribute key="abl.i18n.CENTURY_YEAR_OFFSET" value="1950"/>
+    <stringAttribute key="abl.i18n.COLLATION_TABLE" value="Basic"/>
+    <stringAttribute key="abl.i18n.DATE_FORMAT" value="mdy"/>
+    <intAttribute key="abl.i18n.FRACTIONAL_SEP" value="46"/>
+    <stringAttribute key="abl.i18n.INTERNAL_CODE_PAGE" value="1252"/>
+    <stringAttribute key="abl.i18n.STREAM_CODE_PAGE" value="1252"/>
+    <intAttribute key="abl.i18n.THOUSANDS_SEP" value="44"/>
+    <booleanAttribute key="abl.i18n.USE_4_DIGIT_YEAR" value="false"/>
+    <booleanAttribute key="abl.i18n.USE_DEFAULTS" value="false"/>
+    <booleanAttribute key="abl.i18n.USE_OS_LOCALE" value="true"/>
+    <intAttribute key="abl.performance.MAXIMUM_MEMORY" value="65534"/>
+    <intAttribute key="abl.performance.STACK_SIZE" value="200"/>
+    <stringAttribute key="abl.performance.TEMP_DIRECTORY" value="c:/progress/wrk/oe13.1"/>
+    <booleanAttribute key="abl.performance.USE_DEFALTS" value="false"/>
+    <booleanAttribute key="abl.profiling.ENABLE_LISTING" value="false"/>
+    <booleanAttribute key="abl.profiling.ENABLE_PROFILING" value="false"/>
+    <booleanAttribute key="abl.profiling.ENABLE_TRACING" value="false"/>
+    <stringAttribute key="abl.profiling.PROFILER_DESCRIPTION" value=""/>
+    <stringAttribute key="abl.profiling.PROFILER_DIRECTORY" value=""/>
+    <booleanAttribute key="abl.profiling.USE_RELATIVE_PATH" value="true"/>
+    <booleanAttribute key="abl.startup.ERROR_STACK_TRACE" value="true"/>
+    <stringAttribute key="abl.startup.WORKING_DIRECTORY" value="C:\Users\dris440915\git\AdventOfCode"/>
+    <booleanAttribute key="org.eclipse.debug.core.ATTR_FORCE_SYSTEM_CONSOLE_ENCODING" value="false"/>
+    <listAttribute key="org.eclipse.debug.core.MAPPED_RESOURCE_PATHS">
+        <listEntry value="/AdventOfCode"/>
+    </listAttribute>
+    <listAttribute key="org.eclipse.debug.core.MAPPED_RESOURCE_TYPES">
+        <listEntry value="4"/>
+    </listAttribute>
+    <booleanAttribute key="org.eclipse.debug.core.capture_output" value="false"/>
+    <booleanAttribute key="org.eclipse.debug.ui.ATTR_CONSOLE_OUTPUT_ON" value="false"/>
+    <booleanAttribute key="org.eclipse.debug.ui.ATTR_LAUNCH_IN_BACKGROUND" value="false"/>
+    <booleanAttribute key="org.eclipse.debug.ui.private" value="false"/>
+</launchConfiguration>
