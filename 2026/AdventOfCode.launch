@@ -10,7 +10,7 @@
     <stringAttribute key="abl.client.PROVERSION" value="13.1 (64-bit)"/>
     <booleanAttribute key="abl.client.USE_TTY" value="true"/>
     <booleanAttribute key="abl.databases.USE_PROJECT" value="true"/>
-    <stringAttribute key="abl.debug.ABL_PROGRAM" value="01\part2.cls"/>
+    <stringAttribute key="abl.debug.ABL_PROGRAM" value="02\part2.cls"/>
     <stringAttribute key="abl.debug.ATTR_ABL_PROJECT_NAME" value="AdventOfCode"/>
     <booleanAttribute key="abl.debug.GENERATE_LAUNCHER_PROGRAM" value="true"/>
     <booleanAttribute key="abl.debug.PROPATH_USE_DEFAULT" value="true"/>
