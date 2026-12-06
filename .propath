@@ -6,4 +6,6 @@
     <propathentry env="tty" kind="con" path="com.openedge.pdt.text.TTY_LIBRARIES" platform="All"/>
     <propathentry env="all" kind="con" path="com.openedge.pdt.text.DLC_PATHS" platform="All"/>
     <propathentry env="all" kind="dir" path="@{ROOT}\2026" platform="All"/>
+    <propathentry env="all" kind="dir" path="@{ROOT}\2025" platform="All"/>
+    <propathentry env="all" kind="dir" path="@{ROOT}\2024" platform="All"/>
 </propath>
